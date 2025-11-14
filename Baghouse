@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Usman Bag Work - School Bags</title>
+
+<style>
+/* Reset & Body */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background: #f0f8ff;
+}
+
+/* Header */
+header {
+    background: #0077cc;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+header p {
+    font-size: 1.1rem;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Banner */
+.hero {
+    background: url('https://via.placeholder.com/1200x450?text=Usman+Bag+Work+School+Bags') no-repeat center/cover;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 6px #000;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* Section Titles */
+.section-title {
+    text-align: center;
+    margin: 40px 0 20px;
+    font-size: 2rem;
+    color: #0055aa;
+}
+
+/* Products */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 20px 40px;
+}
+
+.card {
+    background: #fff;
+    width: 280px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+.card img {
+    width: 100%;
+    display: block;
+}
+.card h3 {
+    color: #0077cc;
+    margin: 15px 0 5px;
+}
+.card p {
+    padding: 0 10px;
+    color: #333;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px 0;
+    background: #0077cc;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+.btn:hover {
+    background: #005fa3;
+}
+
+/* Contact Section */
+.contact-box {
+    background: #fff;
+    width: 90%;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.contact-box h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0077cc;
+}
+.contact-box p {
+    margin-bottom: 10px;
+}
+.contact-box form input, 
+.contact-box form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.contact-box form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.contact-box form button:hover {
+    background: #005fa3;
+}
+
+/* Footer */
+footer {
+    background: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>Usman Bag Work</h1>
+    <p>Colorful & Durable School Bags for Kids</p>
+    <nav>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+    Premium School Bags • Stylish & Durable
+</div>
+
+<!-- Products -->
+<h2 class="section-title" id="products">Our School Bags</h2>
+
+<div class="products">
+    <div class="card">
+        <img src="https://via.placeholder.com/280x200?text=Backpack" alt="Backpack">
+        <h3>Backpack Bag</h3>
+        <p>Spacious, lightweight, and perfect for school books.</p>
+        <a class="btn" href="https://wa.me/92300XXXXXXX">Order on WhatsApp</a>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/280x200?text=Printed+Bag" alt="Printed Bag">
+        <h3>Printed Bag</h3>
+        <p>Fun designs and durable stitching for kids.</p>
+        <a class="btn" href="https://wa.me/92300XXXXXXX">Order on WhatsApp</a>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/280x200?text=Travel+Bag" alt="Travel Bag">
+        <h3>Travel Bag</h3>
+        <p>Large and sturdy, ideal for trips and school activities.</p>
+        <a class="btn" href="https://wa.me/92300XXXXXXX">Order on WhatsApp</a>
+    </div>
+</div>
+
+<!-- Contact -->
+<h2 class="section-title" id="contact">Contact Us</h2>
+
+<div class="contact-box">
+    <h3>Get in Touch</h3>
+    <p>📞 Phone: <b>0300-XXXXXXX</b></p>
+    <p>📩 Email: <b>usmanbagwork@gmail.com</b></p>
+    <p>📍 Address: Your City, Pakistan</p>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+<!-- Footer -->
+<footer>
+    © 2025 Usman Bag Work — All Rights Reserved
+</footer>
+
+</body>
+</html>
